@@ -9,7 +9,7 @@ short ushort sshort
 int  uint sint
 long ulong slong
 
-Floating point types are float and double.
+Floating point types are float and double. Support ++ and -- as method prefix ones are p+ and p-.
 
 ## bool
 method ! returns oposite of caller.
