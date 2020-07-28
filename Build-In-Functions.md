@@ -1,0 +1,20 @@
+# Build-in Functions
+## if
+Arguments are if <condition> <block> <optional else block or another if>
+## while
+Arguments are while <condtion> <block>
+## null
+Returns null pointer.
+## true and false
+Return their respective bool values.
+## return
+Used in functions for returning.
+## <modifier>
+Arguments are <modifier> <block or function expression>. Applies modifier.
+## var
+Used for variable declaration. Arguments are var <variable name> <expression>. Type is inferred from exprssion.
+## fn
+Used for function declaration. Arguments are fn <return type> <name> <list of arugments in format <type> <name>><block>.
+Last argument is optional if certain modifiers are applied.
+## use
+Used for module importing. Arguments are use <block of statment lists with module names or list of module names on one line>.
