@@ -3,7 +3,7 @@
 Arguments are if <condition> <block> <optional else block or another if>
 ## while
 Arguments are while <condtion> <block>
-## null
+## nil
 Returns null pointer.
 ## true and false
 Return their respective bool values.
