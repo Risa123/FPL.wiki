@@ -1,0 +1,24 @@
+# Data Types
+## void
+The void type.
+## Numbers
+integer numbers
+base unsigned signed
+byte ubyte sbyte
+short ushort sshort
+int  uint sint
+long ulong slong
+
+Floating point types are float and double.
+
+## bool
+method ! returns oposite of caller.
+## string
+method get <int/long i> returns character at i index.
+method set <int/long i> set character at i index.
+
+## char
+method asByte returns its byte value.
+
+##pointers
+Declared in format <type>* * is part of type name. Supports pointer arithmetic.
