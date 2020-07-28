@@ -11,3 +11,9 @@ Used for instance declarations.
 ## (type)
 Used for variable declaration. Arguments are <type>  <va1> <optional defintion>,<var2> <optional defintion>..
 Native variables cannot have defintion.
+
+##(function)
+Represents declared functions.
+
+## &(function)
+Used to get function pointers.
