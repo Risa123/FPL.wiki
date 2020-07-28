@@ -1,0 +1,5 @@
+# Modifiers
+## const
+Used for constant declaration.
+## native
+Declares function or variable to be native. C identifiers are enforced and name mangling is not used. Functions may omit block argument.
