@@ -18,3 +18,9 @@ Used for function declaration. Arguments are fn <return type> <name> <list of ar
 Last argument is optional if certain modifiers are applied.
 ## use
 Used for module importing. Arguments are use <block of statment lists with module names or list of module names on one line>.
+
+## class
+Declares class. Currently can only contain attribude declarations with defintion.
+
+## []
+Declares static array. Arguments are [] <type> <name> <optional defintion>. Currently declares a pointer.
