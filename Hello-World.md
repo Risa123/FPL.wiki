@@ -2,6 +2,6 @@
 Now we can write this traditional program.
 
 `use std.backend #imports function puts`  
-`fn void main {`  
+`native fn void main {`  
 `puts "Hello World!"`  
 `}`  
