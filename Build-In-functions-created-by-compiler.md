@@ -12,7 +12,7 @@ Used for instance declarations.
 Used for variable declaration. Arguments are <type>  <va1> <optional defintion>,<var2> <optional defintion>..
 Native variables cannot have defintion.
 
-##(function)
+## (function)
 Represents declared functions.
 
 ## &(function)
