@@ -1,4 +1,4 @@
-# Build-In functions created by compiler
+
 ## (variable)
 Represent variables. Can use "variable methods". 
 "variable methods"
