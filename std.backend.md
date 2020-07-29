@@ -1,4 +1,3 @@
-# std.backend
 Protypes of selected functions or variables from stdc.
 int puts string str  
 void exit int exitCode  
