@@ -21,4 +21,5 @@ method set <int/long i> set character at i index.
 method asByte returns its byte value.
 
 ##pointers
-Declared in format <type>* * is part of type name. Supports pointer arithmetic.
+Declared in format <type>* * is part of type name. Supports pointer arithmetic. 
+method drf used for dereference if pointer is functional  it is used as function call
