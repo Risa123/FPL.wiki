@@ -4,7 +4,7 @@ Represent variables. Can use "variable methods".
 "variable methods"
 = <expression> redefines variable
 & returns pointer to variable
-Number variables have +=,-=,*=,/=. If integral they also have %=. Pointers have drf= aka. dereference equals variable method.
+Number variables have +=,-=,*=,/=. If integral they also have %=. Pointers have drf= aka. dereference and define variable method.
 
 ## (class)
 Used for instance declarations.
