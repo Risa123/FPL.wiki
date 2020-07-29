@@ -1,4 +1,3 @@
-# Atom types
 ## Identificator
 An Identificator is any atom which is not of another type.
 ## String
