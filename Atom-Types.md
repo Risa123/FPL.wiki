@@ -14,4 +14,4 @@ S sshort ushort
 
 ## Special Atoms
 Special atoms are ARGS_END and ARG_SEPARATOR reprsented by ; and , respectivelly.
-0.0.5 introduces a new one CLASS_SELECTOR represented by :.
+0.0.5 introduces a new one CLASS_SELECTOR represented by : .
