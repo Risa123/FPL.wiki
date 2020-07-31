@@ -7,7 +7,10 @@ Represent variables. Can use "variable methods".
 Number variables have +=,-=,*=,/=,++,-- and postfixed p+ and p-. If integral they also have %=. Pointers have drf= aka. dereference and define variable method.
 
 ## (class)
-Used for instance declarations.
+Used for instance declarations. Except that : (CLASS_SEPARATOR) is used for acessing static fields.
+All classes have these static methods:
+ size returns type's size
+ new dynamically allocates new instance
 ## (type)
 Used for variable declaration. Arguments are (type)  (va1) (optional defintion),(var2) (optional defintion)..
 Native variables cannot have defintion.
