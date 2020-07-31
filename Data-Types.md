@@ -24,4 +24,4 @@ method asByte returns its byte value.
 Declared in format <type>* * is part of type name. Supports pointer arithmetic. 
 method drf used for dereference if pointer is functional  it is used as function call
 ## memory
-Represents memory adresss or size.
+Represents memory address or size.
