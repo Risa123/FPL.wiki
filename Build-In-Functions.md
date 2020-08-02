@@ -20,7 +20,9 @@ Last argument is optional if certain modifiers are applied.
 Used for module importing. Arguments are use <block of statment lists with module names or list of module names on one line>.
 
 ## class
-Declares class. Currently can only contain attribude declarations with defintion.
+Declares class. Can contain fields and methods and constructor.
+### this
+Used to write constructor same as fn without name and return type. Cannot be native.
 
 ## []
 Declares static array. Arguments are [] <type> <name> <optional defintion>. Currently declares a pointer.
