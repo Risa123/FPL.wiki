@@ -12,7 +12,7 @@ Used in functions for returning.
 ## <modifier>
 Arguments are <modifier> <block or function expression>. Applies modifier.
 ## var
-Used for variable declaration. Arguments are var <variable name> <expression>. Type is inferred from exprssion.
+Used for variable declaration. Arguments are var <variable name> <expression>. Type is inferred from exprssion. Declarations of individual variables are separated by END_ARGS.
 ## fn
 Used for function declaration. Arguments are fn <return type> <name> <list of arugments in format <type> <name>><block>.
 Last argument is optional if certain modifiers are applied.
