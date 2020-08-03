@@ -12,7 +12,7 @@ All classes have these static methods:
  size returns type's size
  new dynamically allocates new instance
 ## (type)
-Used for variable declaration. Arguments are (type)  (va1) (optional defintion),(var2) (optional defintion)..
+Used for variable declaration. Arguments are (type)  (va1) (optional defintion);(var2) (optional defintion)..
 Native variables cannot have defintion.
 
 ## (function)
