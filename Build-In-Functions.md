@@ -20,7 +20,8 @@ Last argument is optional if certain modifiers are applied.
 Used for module importing. Arguments are use <block of statment lists with module names or list of module names on one line>.
 
 ## class
-Declares class. Can contain fields and methods and constructor.
+Declares class. Can contain fields and methods and constructor. All methods have this variable to access instance fields.
+Arguments for function are class <name> <parent type>.
 ### this
 Used to write constructor same as fn without name and return type. Cannot be native.
 
