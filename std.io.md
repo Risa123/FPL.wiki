@@ -1,5 +1,5 @@
 ## class FileHandler
-protected void* handle
+protected void* handle  
 fn void close
 
 ## class FileWriter FileHandler
