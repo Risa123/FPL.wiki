@@ -17,5 +17,5 @@ fn void close
 ## interface Readable
 fn void read byte* p memory size
 
-## interface Writasble
+## interface Writable
 fn void read byte* p memory size
