@@ -1,9 +1,21 @@
-## class FileHandler
+## class FileHandler Closeable
 protected void* handle  
+this string name string mode
 fn void close
 
-## class FileWriter FileHandler
+## class FileWriter FileHandler Writable
+this string name
 fn void write byte* p memory size
 
-## class FileReader FileHandler
+## class FileReader FileHandler Readable
+this string name
+fn void read byte* p memory size
+
+## interface Closeable
+fn void close
+
+## interface Readable
+fn void read byte* p memory size
+
+## interface Writasble
 fn void read byte* p memory size
