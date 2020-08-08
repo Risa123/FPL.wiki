@@ -21,7 +21,7 @@ method set <int/long i> set character at i index.
 Represents ascii char can be casted to integer numbers and vice-versa.
 
 ## pointers
-Declared in format <type>* * is part of type name. Supports pointer arithmetic. 
+Declared in format (type)* * is part of type name. Supports pointer arithmetic. 
 method drf used for dereference if pointer is functional  it is used as function call
 ## memory
 Represents memory address or size.
