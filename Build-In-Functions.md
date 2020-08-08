@@ -26,7 +26,7 @@ Arguments for function are class <name> <parent type>.
 Used to write constructor same as fn without name and return type. Cannot be native. If arguments are ended by ARGS_END they can be followed by call to
 constructor of parent type.  
 Example:
- this <arguments>;<parent constrctor arguments>
+ this (arguments);(parent constrctor arguments) (optional block)
 
 ## []
 Declares static array. Arguments are [] <type> <name> <optional defintion>. Currently declares a pointer.
