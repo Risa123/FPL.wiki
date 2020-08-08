@@ -18,7 +18,7 @@ method get <int/long i> returns character at i index.
 method set <int/long i> set character at i index.
 
 ## char
-method asByte returns its byte value.
+Represents ascii char can be casted to integer numbers and vice-versa.
 
 ## pointers
 Declared in format <type>* * is part of type name. Supports pointer arithmetic. 
