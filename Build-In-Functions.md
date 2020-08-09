@@ -33,3 +33,6 @@ Declares static array. Arguments are [] <type> <name> <optional defintion>. Curr
 
 ## interface
 Declares interface. Inteface can only declare methods wich are automatically abstract so there is no need to do so explicitly.
+
+## main
+Used to declare main function. Can only be used in main module. requires int as return.
