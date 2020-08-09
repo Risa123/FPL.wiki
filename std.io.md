@@ -9,7 +9,7 @@ fn void write byte* p memory size
 
 ## class FileReader FileHandler Readable
 this string name
-fn void read byte* p memory size
+fn void read byte* p memory size  
 fn bool ready
 
 ## interface Closeable
