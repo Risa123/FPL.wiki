@@ -1,7 +1,5 @@
-
-Now we can write this traditional program.
-
+To make this traditional program write this to your main module:
 `use std.backend #imports function puts`  
-`native fn void main {`  
-`puts "Hello World!"`  
+`main {`  
+` puts "Hello World!"`  
 `}`  
