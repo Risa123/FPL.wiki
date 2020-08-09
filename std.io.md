@@ -16,7 +16,7 @@ fn bool ready
 fn void close
 
 ## interface Readable
-fn void read byte* p memory size¨
+fn void read byte* p memory size  
 fn bool ready
 
 ## interface Writable
