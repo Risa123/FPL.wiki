@@ -12,7 +12,7 @@ long ulong slong
 Floating point types are float and double.
 
 ## bool
-method ! returns oposite of caller.
+Operators !,&&,&,|,|| are supported.
 ## string
 method get <int/long i> returns character at i index.
 method set <int/long i> set character at i index.
