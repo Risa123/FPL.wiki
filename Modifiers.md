@@ -11,3 +11,5 @@ Makes variable invisible outside of class.
 Used for declaring abstract classes and methods.
 ## virtual
 Declares method to be virtual.
+## override
+Used for overriding methods.
