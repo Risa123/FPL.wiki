@@ -1,27 +1,27 @@
 
 ## if
-Arguments are if <condition> <block> <optional else block or another if>
+Arguments are if (condition) (block) (optional else block or another if)
 ## while
-Arguments are while <condtion> <block>
+Arguments are while (condtion) (block)
 ## nil
 Returns null pointer.
 ## true and false
 Return their respective bool values.
 ## return
 Used in functions for returning.
-## <modifier>
-Arguments are <modifier> <block or function expression>. Applies modifier.
+## (modifier)
+Arguments are (modifier) (block or function expression). Applies modifier.
 ## var
-Used for variable declaration. Arguments are var <variable name> <expression>. Type is inferred from exprssion. Declarations of individual variables are separated by END_ARGS.
+Used for variable declaration. Arguments are var (variable name) (expression). Type is inferred from exprssion. Declarations of individual variables are separated by END_ARGS.
 ## fn
-Used for function declaration. Arguments are fn <return type> <name> <list of arugments in format <type> <name>><block>.
+Used for function declaration. Arguments are fn (return type) (name) (list of arugments in format (type) (name))(block).
 Last argument is optional if certain modifiers are applied.
 ## use
-Used for module importing. Arguments are use <block of statment lists with module names or list of module names on one line>.
+Used for module importing. Arguments are use (block of statment lists with module names or list of module names on one line).
 
 ## class
 Declares class. Can contain fields and methods and constructor. All methods have this variable to access instance fields.
-Arguments for function are class <name> <parent type>.
+Arguments for function are class (name) (optional: parent type and or list of interfaces to implement).
 ### this
 Used to write constructor same as fn without name and return type. Cannot be native. If arguments are ended by ARGS_END they can be followed by call to
 constructor of parent type.  
