@@ -29,7 +29,7 @@ Example:
  this (arguments);(parent constrctor arguments) (optional block)
 
 ## []
-Declares static array. Arguments are [] <type> <name> <optional defintion>. Currently declares a pointer.
+Declares static array. Arguments are [] (type) (name) (optional defintion). Currently declares a pointer.
 
 ## interface
 Declares interface. Inteface can only declare methods wich are automatically abstract so there is no need to do so explicitly.
