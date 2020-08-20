@@ -15,6 +15,8 @@ Arguments are (modifier) (block or function expression). Applies modifier.
 Used for variable declaration. Arguments are var (variable name) (expression). Type is inferred from exprssion. Declarations of individual variables are separated by END_ARGS.
 ## fn
 Used for function declaration. Arguments are fn (return type) (name) (list of arugments in format (type) (name))(block).
+## fpointer
+Declares function pointer type arguments are fpointer (return type) (name) (function arguments)
 Last argument is optional if certain modifiers are applied.
 ## use
 Used for module importing. Arguments are use (block of statment lists with module names or list of module names on one line).
