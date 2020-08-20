@@ -8,6 +8,7 @@ byte ubyte sbyte
 short ushort sshort
 int  uint sint
 long ulong slong
+All standart operators supported.
 
 Floating point types are float and double.
 
