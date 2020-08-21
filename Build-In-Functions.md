@@ -39,3 +39,8 @@ Declares interface. Inteface can only declare methods wich are automatically abs
 ## main
 Used to declare main function. Can only be used in main module. requires int as return.  
 If doesn't contain return it implicitly returns zero.
+## cstruct
+Declares C structure. 
+Usage: cstruct <C identifier> {
+ <attribute declaration>
+}
