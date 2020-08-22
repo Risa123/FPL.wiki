@@ -44,3 +44,7 @@ Declares C structure.
 Usage: cstruct <C identifier> {
  <attribute declaration>
 }
+## if_flag (flag)
+Compiles statement/block if flag is present.
+default flags:
+x86 x86_64 and ia64 depending on architecture
