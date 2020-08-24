@@ -6,5 +6,5 @@ Basic module imported automatically into all modules.
 ## string getName
 
 # class Exception 
-# this string message
-# virtual string getMessage
+## this string message
+## virtual string getMessage
