@@ -8,3 +8,4 @@ Basic module imported automatically into all modules.
 # class Exception 
 ## this string message
 ## virtual string getMessage
+## void throw
