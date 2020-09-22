@@ -27,9 +27,9 @@ method drf used for dereference if pointer is functional  it is used as function
 ## memory
 Represents memory address or size.
 
-== all classes
+## all classes
 fn memory getInstnaceSize
 returns memory size of instance
-== instance types
+## instance types
 getObjectSize
 return memory size of object
