@@ -1,11 +1,20 @@
-Protypes of selected functions or variables from stdc.
-int puts string str  
-void exit int exitCode  
-void file_close void* file 
-int system string cmd  
-void* realloc void* p ulong size  
-void* file_open string name string mode  
-void free void* p  
-memory file_read void* file byte* p memory size
-memory file_write void* file byte* p memory size  
-bool file_eof void* file
+# Backend for library.
+fn int puts string str  
+fn void exit int exitCode  
+fn void file_close void* file 
+fn int system string cmd  
+fn void* realloc void* p ulong size  
+fn void* file_open string name string mode  
+fn void free void* p  
+fn memory file_read void* file byte* p memory size
+fn memory file_write void* file byte* p memory size  
+fn bool file_eof void* file
+fn int file_flush void* file
+fn int file_setBuffer void* file byte* buffer int mode memory size
+void* stderr
+void* stdin
+void* stdout
+## mode arguments for file_setBuffer 
+int IO_NO_BUFFER  ## disables buffer
+int IO_FULL_BUFFER ## buffer is flushed when full
+int IO_LINE_BUFFER ## buffer is flushed on new_line
