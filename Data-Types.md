@@ -13,11 +13,11 @@ All standart operators supported.
 Floating point types are float and double.
 
 ## bool
-Operators !,&&,&,|,|| are supported.
+Operators !,&&,&,|,||,==,!= are supported.
 ## string
-method get <int/long i> returns character at i index.
-method set <int/long i> set character at i index.
-
+Method get <int/long i> returns character at i index.
+Method getLength returns length of string. 
+Method equals<string str> compares string to anoghter.
 ## char
 Represents ascii char can be casted to integer numbers and vice-versa.
 
@@ -28,7 +28,7 @@ method drf used for dereference if pointer is functional  it is used as function
 Represents memory address or size.
 
 ## all classes
-fn memory getInstnaceSize
+fn memory getInstanceSize
 returns memory size of instance
 ## instance types
 getObjectSize
