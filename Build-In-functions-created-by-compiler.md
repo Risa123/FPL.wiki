@@ -4,7 +4,7 @@ Represent variables. Can use "variable methods".
 "variable methods"
 = <expression> redefines variable
 & returns pointer to variable
-Number variables have +=,-=,*=,/=,++,-- and postfixed p+ and p-. If integral they also have %=. Pointers have drf= aka. dereference and define variable method.
+Number variables have +=,-=,*=,/=,++,-- and postfixed p+ and p-. If integral they also have %=. Pointers have drf= aka. dereference and define variable method. If not followed by END_ARGS next identifier will be considered method call. 
 
 ## (class)
 Used for instance declarations. Except that : (CLASS_SEPARATOR) is used for acessing static fields.
