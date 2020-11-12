@@ -15,12 +15,12 @@ Floating point types are float and double.
 ## bool
 Operators !,&&,&,|,||,==,!= are supported.
 ## string
-Method get <int/long i> returns character at i index.
-Method getLength returns length of string. 
-Method equals<string str> compares string to another.
+Method get <int/long i> returns character at i index.  
+Method getLength returns length of string.   
+Method equals<string str> compares string to another.  
 ## char
-Represents ascii char can be casted to integer numbers and vice-versa.
-
+Represents ascii char can be casted to integer numbers and vice-versa.  
+Operators == and != are supported.
 ## pointers
 Declared in format (type)* * is part of type name. Supports pointer arithmetic. 
 method drf used for dereference if pointer is functional  it is used as function call
