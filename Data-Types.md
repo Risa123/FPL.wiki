@@ -17,7 +17,7 @@ Operators !,&&,&,|,||,==,!= are supported.
 ## string
 Method get <int/long i> returns character at i index.
 Method getLength returns length of string. 
-Method equals<string str> compares string to anoghter.
+Method equals<string str> compares string to another.
 ## char
 Represents ascii char can be casted to integer numbers and vice-versa.
 
