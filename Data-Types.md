@@ -17,8 +17,8 @@ Operators !,&&,&,|,||,==,!= are supported.
 fn string toString converts bool to string  
 ## string
 Method get <int/long i> returns character at i index.  
-Method getLength returns length of string.   
-Method equals<string str> compares string to another.  
+fn uint getLength returns length of string.     
+fn bool equals<string str> compares string to another.    
 ## char
 Represents ascii char can be casted to integer numbers and vice-versa.  
 Operators == and != are supported.
