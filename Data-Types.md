@@ -13,7 +13,8 @@ All standart operators supported.
 Floating point types are float and double.
 
 ## bool
-Operators !,&&,&,|,||,==,!= are supported.
+Operators !,&&,&,|,||,==,!= are supported.  
+fn string toString converts bool to string  
 ## string
 Method get <int/long i> returns character at i index.  
 Method getLength returns length of string.   
