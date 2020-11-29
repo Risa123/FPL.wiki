@@ -21,7 +21,14 @@ fn uint getLength returns length of string.
 fn bool equals<string str> compares string to another.    
 ## char
 Represents ascii char can be casted to integer numbers and vice-versa.  
-Operators == and != are supported.
+Operators == and != are supported.  
+fn bool isDigit checks if char is digit.   
+fn bool isControl checks if char is control character.   
+fn bool isLetter checks if char is letter.   
+fn bool isUpper checks if char is in uppercase.  
+fn bool isLower checks if char is in lowercase.  
+fn bool isHexDigit checks if char could be part of hexadecimal digit.  
+fn bool isBlank checks if char is space or tabulator.  
 ## pointers
 Declared in format (type)* * is part of type name. Supports pointer arithmetic. 
 method drf used for dereference if pointer is functional  it is used as function call
