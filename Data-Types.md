@@ -29,6 +29,9 @@ fn bool isUpper checks if char is in uppercase.
 fn bool isLower checks if char is in lowercase.  
 fn bool isHexDigit checks if char could be part of hexadecimal digit.  
 fn bool isBlank checks if char is space or tabulator.  
+fn bool isPunct checks if char is punctuation character.  
+fn char toLower converts char to lowercased one.  
+fn char toUpper converts char to uppercased one.  
 ## pointers
 Declared in format (type)* * is part of type name. Supports pointer arithmetic. 
 method drf used for dereference if pointer is functional  it is used as function call
