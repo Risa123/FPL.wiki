@@ -4,8 +4,8 @@ The language name is an acronym for Function Processing Language. As the name su
 Code with all syntactic phenomena:  
 main {  
  puts "Hello World!" #comment  
- (for more  
- lines)  
+ (multi 
+  line one)  
  some_func "string", $ c #arguments are two expressions (interpreted as a command sheet) separated by ARG_SEPARATOR  
  math_func 1,0x0,1F, 1D, var0 + var1 #function var0 with argument which is identifier +, which considers as its argument var1  
  some_class: getInstanceSize # CLASS_SELECTOR as an argument causes a call to the static getInstanceSize method  
