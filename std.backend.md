@@ -16,6 +16,8 @@ fn int file_setBuffer void* file byte* buffer int mode memory size
 void* stderr
 void* stdin
 void* stdout
+## cstruct ContextData
+implementation defined
 ## mode arguments for file_setBuffer 
 int IO_NO_BUFFER  ## disables buffer
 int IO_FULL_BUFFER ## buffer is flushed when full
