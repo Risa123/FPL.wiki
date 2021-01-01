@@ -1,2 +1,4 @@
 # void exit int exitCode
-terminates program with exitCode exit code.
+Terminates program with exitCode exit code.
+# void execute string cmd
+Executes terminal command.
