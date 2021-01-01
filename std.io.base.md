@@ -2,11 +2,11 @@
 ## interface Closeable
 fn void close
 
-## interface Readable
+## interface Readable Closable
 fn void read byte* p memory size  
 fn bool ready
 
-## interface Writable
+## interface Writable Closable
 fn void read byte* p memory size
 
 ## class IOException Exception
