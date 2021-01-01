@@ -17,7 +17,7 @@ void* stderr
 void* stdin
 void* stdout
 ## cstruct ContextData
-implementation defined
+Implementation defined.
 ## mode arguments for file_setBuffer 
 int IO_NO_BUFFER  ## disables buffer
 int IO_FULL_BUFFER ## buffer is flushed when full
