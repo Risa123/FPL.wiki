@@ -1,8 +1,10 @@
 # Backend for library.
 fn int puts string str  
-fn void exit int exitCode  
+fn void exit int exitCode 
+fn void contextRestore ContextData context --longjmp
+fn int contextSave ContextData context --setjmp
 fn void file_close void* file 
-fn int system string cmd  
+fn int execute string cmd  
 fn void* realloc void* p ulong size  
 fn void* file_open string name string mode  
 fn void free void* p  
