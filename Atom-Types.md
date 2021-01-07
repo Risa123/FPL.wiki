@@ -15,4 +15,4 @@ L slong ulong
 Hexadecimal Numbers are supported.
 
 ## Special Atoms
-Special atoms are ARGS_END,ARG_SEPARATOR and CLASS_SELECTOR reprsented by ;  , and : respectivelly.
+Special atoms are ARGS_END,ARG_SEPARATOR and CLASS_SELECTOR represented by ;  , and : respectivelly.
