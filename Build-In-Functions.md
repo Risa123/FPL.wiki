@@ -41,9 +41,9 @@ Used to declare main function. Can only be used in main module. requires int as 
 If doesn't contain return it implicitly returns zero.
 ## cstruct
 Declares C structure. 
-Usage: cstruct <C identifier> {
- <attribute declaration>
-}
+Usage: cstruct (C identifier) (optionaly: align number of bytes for memory alignment){  
+ (attribute declaration)  
+}  
 ## if_flag (flag)
 Compiles statement/block if flag is present.
 default flags:
