@@ -7,7 +7,7 @@ fn void read byte* p memory size
 fn bool ready
 
 ## interface Writable Closeable
-fn void read byte* p memory size
+fn void write byte* p memory size
 
 ## class IOException Exception
 this string message
