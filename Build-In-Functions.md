@@ -2,7 +2,7 @@
 ## if
 Arguments are if (condition) (block) (optional else block or another if)
 ## while
-Arguments are while (condtion) (block)
+Arguments are while (condition) (block)
 ## nil
 Returns null pointer.
 ## true and false
@@ -14,7 +14,7 @@ Arguments are (modifier) (block or function expression). Applies modifier.
 ## var
 Used for variable declaration. Arguments are var (variable name) (expression). Type is inferred from exprssion. Declarations of individual variables are separated by END_ARGS.
 ## fn
-Used for function declaration. Arguments are fn (return type) (name) (list of arugments in format (type) (name))(block).
+Used for function declaration. Arguments are fn (return type) (name) (list of arugments in format (type) (name))(block/= expression).
 ## fpointer
 Declares function pointer type arguments are fpointer (return type) (name) (function arguments)
 Last argument is optional if certain modifiers are applied.
@@ -47,4 +47,8 @@ Usage: cstruct (C identifier) (optionaly: align number of bytes for memory align
 ## if_flag (flag)
 Compiles statement/block if flag is present.
 default flags:
-x86 x86_64 and ia64 depending on architecture
+x86 x64 and ia64 depending on architecture
+## alias (name) (function)  
+Creates alias (name) for (function).   
+## typedef (name) (orignal type / [] (len) (original type))  
+Creates new type from (orignal type).   
