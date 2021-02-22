@@ -13,6 +13,8 @@ fn memory file_write void* file byte* p memory size
 fn bool file_eof void* file
 fn int file_flush void* file
 fn int file_setBuffer void* file byte* buffer int mode memory size
+fn bool contextSave Context context #saves function context to context
+fn void contextRestore Context context #restores function context
 void* stderr
 void* stdin
 void* stdout
