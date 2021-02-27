@@ -52,3 +52,9 @@ x86 x64 and ia64 depending on architecture
 Creates alias (name) for (function).   
 ## typedef (name) (orignal type / [] (len) (original type))  
 Creates new type from (orignal type).   
+## try-catch-finally
+Usage:
+`try{  
+}catch (exception type or nothing when catch all exceptions)catch{  
+ Exceptions are stored in variable ex.  
+}`   
