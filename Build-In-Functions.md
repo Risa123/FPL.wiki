@@ -57,4 +57,4 @@ Usage:
 `try{  
 }catch (exception type or nothing when catch all exceptions)catch{  
  Exceptions are stored in variable ex.  
-}`   
+}finally{ } (optional)`   
