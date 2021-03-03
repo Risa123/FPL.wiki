@@ -16,7 +16,7 @@ fn int fileSetBuffer void* file byte* buffer int mode memory size
 fn bool contextSave Context context #saves function context to context
 fn void contextRestore Context context #restores function context
 void* stderr  
-void* stdin   # 
+void* stdin  
 void* stdout
 ## typedef ContextData
 Implementation defined.
