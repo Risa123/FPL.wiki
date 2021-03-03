@@ -20,7 +20,7 @@ void* stdin
 void* stdout
 ## typedef ContextData
 Implementation defined.
-## mode arguments for file_setBuffer 
+## mode arguments for fileSetBuffer 
 int IO_NO_BUFFER  #disables buffer  
 int IO_FULL_BUFFER #buffer is flushed when full  
 int IO_LINE_BUFFER #buffer is flushed on new_line  
