@@ -8,10 +8,10 @@ fn int execute string cmd
 fn void* realloc void* p ulong size  
 fn void* fileOpen string name string mode  
 fn void free void* p  
-fn memory fileRead void* file byte* p memory size
-fn memory fileWrite void* file byte* p memory size  
-fn bool fileEof void* file
-fn int fileFlush void* file
+fn memory fileRead void* file byte* p memory size  
+fn memory fileWrite void* file byte* p memory size    
+fn bool fileEof void* file  
+fn int fileFlush void* file   
 fn int fileSetBuffer void* file byte* buffer int mode memory size
 fn bool contextSave Context context #saves function context to context
 fn void contextRestore Context context #restores function context
