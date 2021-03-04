@@ -13,7 +13,7 @@ All classes have these static methods:
  new dynamically allocates new instance
 ## (type)
 Used for variable declaration. Arguments are (type)  (va1) (optional defintion);(var2) (optional defintion)..
-Native variables cannot have defintion.
+Native variables cannot have definition.
 
 ## (function)
 Represents declared functions.
