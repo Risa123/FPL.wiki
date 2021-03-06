@@ -14,7 +14,7 @@ Arguments are (modifier) (block or function expression). Applies modifier.
 ## var
 Used for variable declaration. Arguments are var (variable name) (expression). Type is inferred from exprssion. Declarations of individual variables are separated by END_ARGS.
 ## fn
-Used for function declaration. Arguments are fn (return type) (name) (list of arugments in format (type) (name))(block/= expression).
+Used for function declaration. Arguments are fn (return type) (name)(optional (:list of attributes)) (list of arguments in format (type) (name))(block/= expression).
 ## fpointer
 Declares function pointer type arguments are fpointer (return type) (name) (function arguments)
 Last argument is optional if certain modifiers are applied.
