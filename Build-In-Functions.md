@@ -23,7 +23,7 @@ Used for module importing. Arguments are use (block of statment lists with modul
 
 ## class
 Declares class. Can contain fields and methods and constructor. All methods have this variable to access instance fields.
-Arguments for function are class (name) (optional: parent type and or list of interfaces to implement).
+Arguments for function are class (name) (optional: ;(template type arguments);) (optional: parent type and or list of interfaces to implement).
 ### this
 Used to write constructor same as fn without name and return type. Cannot be native. If arguments are ended by ARGS_END they can be followed by call to
 constructor of parent type.  
