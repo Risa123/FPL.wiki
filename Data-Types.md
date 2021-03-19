@@ -38,7 +38,6 @@ Can be cast to string.
 method drf used for dereference if pointer is functional  it is used as function call
 ## memory
 Represents memory address or size.
-
 ## all classes
 fn memory getInstanceSize
 returns memory size of instance
