@@ -34,6 +34,7 @@ fn char toLower converts char to lowercased one.
 fn char toUpper converts char to uppercased one.  
 ## pointers
 Declared in format (type)* * is part of type name. Supports pointer arithmetic. 
+Can be cast to string.
 method drf used for dereference if pointer is functional  it is used as function call
 ## memory
 Represents memory address or size.
