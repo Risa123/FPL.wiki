@@ -16,7 +16,8 @@ Floating point types are float and double.
 Operators !,&&,&,|,||,==,!= are supported.  
 fn string toString converts bool to string  
 ## string
-Method get <int/long i> returns character at i index.  
+fn char set <int i char c> sets character.
+fn char get <int i> returns character at i index.  
 fn uint getLength returns length of string.     
 fn bool equals<string str> compares string to another.    
 ## char
