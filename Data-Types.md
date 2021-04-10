@@ -16,10 +16,11 @@ Floating point types are float and double.
 Operators !,&&,&,|,||,==,!= are supported.  
 fn string toString converts bool to string  
 ## string
-fn char set <int i char c> sets character.
-fn char get <int i> returns character at i index.  
+fn char set <int i char c> sets character.  
+fn char get <int i> returns character at i index.    
 fn uint getLength returns length of string.     
-fn bool equals<string str> compares string to another.    
+fn bool ==<string str> compares string to another.    
+fn string +<string str> concatiates this and str and returns new resulting string.  
 ## char
 Represents ascii char can be casted to integer numbers and vice-versa.  
 Operators == and != are supported.  
