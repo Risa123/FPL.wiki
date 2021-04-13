@@ -9,7 +9,7 @@ short ushort sshort
 int  uint sint
 long ulong slong
 All standart operators supported.
-
+Integer numbers have toString method.
 Floating point types are float and double.
 
 ## bool
@@ -34,6 +34,7 @@ fn bool isBlank checks if char is space or tabulator.
 fn bool isPunct checks if char is punctuation character.  
 fn char toLower converts char to lowercased one.  
 fn char toUpper converts char to uppercased one.  
+fn string toString converts char to string
 ## pointers
 Declared in format (type)* * is part of type name. Supports pointer arithmetic. 
 Can be cast to string.
