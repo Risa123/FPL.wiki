@@ -3,4 +3,4 @@ The format is following:
 `output file = (name of output file) `  
 `gcc = (gcc installation directory)`  
 `mainModule = (module which serves as main)`  
-`(optional) ccArgs = (arguments for gcc C compiler)`  
+`(optional) ccArgs = (arguments for gcc)`  
