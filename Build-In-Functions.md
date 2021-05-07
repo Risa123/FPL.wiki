@@ -48,12 +48,12 @@ Declares interface. Inteface can only declare methods wich are automatically abs
 ## main
 Used to declare main function. Can only be used in main module. requires int as return.  
 If doesn't contain return it implicitly returns zero.
-## cstruct
-Declares C structure. 
-Usage: cstruct (C identifier) (optionaly: align number of bytes for memory alignment or no argument){  
+## struct
+Declares structure. 
+Usage: cstruct (identifier) (optionaly: align number of bytes for memory alignment or no argument){  
  (attribute declaration)  
 }  
-## if_flag (flag)
+## ifFlag (flag)
 Compiles statement/block if flag is present.
 default flags:
 x86 x64 and ia64 depending on architecture
