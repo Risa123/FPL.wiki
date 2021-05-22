@@ -44,6 +44,10 @@ Represents memory address or size.
 ## all classes
 fn memory getInstanceSize
 returns memory size of instance
+fn type* alloc
+Allocates for one value of type and returns pointer to it.
+fn type* alloc[] memory size 
+Allocates memory for array of type values and returns pointer to it.
 ## instance types
 getObjectSize
 return memory size of object
