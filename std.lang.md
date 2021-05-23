@@ -29,4 +29,6 @@ Allocates new C string from this one at returns pointer.
 # fn realloc void* p memory newSize
 Attempts to resize a block of memory allocated by malloc.
 # fn malloc memory size
-Allocate a block of memory.
+Allocate a block of memory.  
+# fn void print String str  
+Prints str to stdout.  
