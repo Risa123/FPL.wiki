@@ -31,4 +31,4 @@ Attempts to resize a block of memory allocated by malloc.
 # fn malloc memory size
 Allocate a block of memory.  
 # fn void print String str  
-Prints str to stdout.  
+Prints str to stdout.
