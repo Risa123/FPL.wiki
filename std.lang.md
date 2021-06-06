@@ -32,3 +32,5 @@ Attempts to resize a block of memory allocated by malloc.
 Allocate a block of memory.  
 # fn void print String str  
 Prints str to stdout.
+# fn void print char c
+Prints c to stdout.
