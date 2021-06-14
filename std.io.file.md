@@ -1,6 +1,6 @@
 ## class FileHandler Closeable
 protected void* handle  
-this string name string mode  
+this string name char* mode  
 fn void close
 
 ## class FileWriter FileHandler Writable
