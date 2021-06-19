@@ -45,3 +45,6 @@ Allocates memory for array of type values and returns pointer to it.
 ## instance types
 getObjectSize
 return memory size of object
+## enum types
+Methods == and != to compare instances.  
+Method id returns byte value of instance.  
