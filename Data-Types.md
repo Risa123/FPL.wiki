@@ -47,4 +47,4 @@ getObjectSize
 return memory size of object
 ## enum types
 Methods == and != to compare instances.  
-Method id returns byte value of instance.  
+Method id returns ubyte value of instance.  
