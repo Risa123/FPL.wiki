@@ -10,4 +10,15 @@ fn bool ready
 fn void write byte* p memory size
 
 ## class IOException Exception
-this string message
+this string message  
+
+## class DataReader Readable  
+fn void close
+fn void byte* p memory size   
+fn char readChar  
+
+## class DataWriter Writable   
+fn void close   
+fn void writeString String str  
+fn void writeString String str  
+
