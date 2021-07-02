@@ -11,3 +11,10 @@ fn void write byte* p memory size
 this string name  
 fn void read byte* p memory size  
 fn bool ready
+
+## DirectoryStream
+this string name
+fn String read  
+fn long tell  
+fn void seek long loc  
+fn void close  
