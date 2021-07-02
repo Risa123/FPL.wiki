@@ -17,4 +17,6 @@ this string name
 fn String read  
 fn long tell  
 fn void seek long loc  
+fn void reset  
+fn bool ready  
 fn void close  
