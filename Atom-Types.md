@@ -1,5 +1,5 @@
-## Identificator
-An Identificator is any atom which is not of another type.
+## Identifier
+An Identifier is any atom which is not of another type.
 ## String
 Text inside of double quotes. Currently only ascii chars are allowed.
 ## Character
