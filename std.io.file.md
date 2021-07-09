@@ -20,3 +20,6 @@ fn void seek long loc
 fn void reset  
 fn bool ready  
 fn void close  
+
+## isDirectory String path
+## isFile String path
