@@ -53,10 +53,16 @@ Declares structure.
 Usage: cstruct (identifier) (optionaly: align number of bytes for memory alignment or no argument){  
  (attribute declaration)  
 }  
-## ifFlag (flag)
-Compiles statement/block if flag is present.
+## compIf (condition) (value)
+Compiles statement/block if is condition is true.
+### flag 
+Compiles if flag is present.    
 default flags:
 x86 x64 and ia64 depending on architecture
+### isPrimitive (type)  
+Compiles if type is primitive.
+### isInstance (type)  
+Compiles is type is instance type.  
 ## alias (name) (function)  
 Creates alias (name) for (function).   
 ## typedef (name) (orignal type / [] (len) (original type))  
