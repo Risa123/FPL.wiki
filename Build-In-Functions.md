@@ -54,7 +54,7 @@ Usage: cstruct (identifier) (optionaly: align number of bytes for memory alignme
  (attribute declaration)  
 }  
 ## compIf (condition) (value)
-Compiles statement/block if is condition is true.
+Compiles statement/block if is condition is true. When condition name begins is ! condition is inverted.
 ### flag 
 Compiles if flag is present.    
 default flags:
