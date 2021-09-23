@@ -8,6 +8,8 @@ Number variables have +=,-=,*=,/=,++,-- and postfixed p+ and p-. If integer they
 
 ## (class)
 Used for instance declarations. Except that : (CLASS_SEPARATOR) is used for acessing static fields.
+Instance variable declaration:  
+(class) (variable name) optionally init (arguments for constructor)    
 All classes have these static methods:
  size returns type's size
  new dynamically allocates new instance
