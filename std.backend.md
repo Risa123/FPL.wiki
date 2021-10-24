@@ -2,7 +2,6 @@
 fn int puts string str  
 fn void exit int exitCode 
 fn void contextRestore ContextData context --longjmp
-fn int contextSave ContextData context --setjmp
 fn void fileClose void* file 
 fn int execute string cmd  
 fn void* realloc void* p ulong size  
