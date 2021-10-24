@@ -52,7 +52,8 @@ If doesn't contain return it implicitly returns zero.
 Declares structure. 
 Usage: cstruct (identifier) (optionaly: align number of bytes for memory alignment or no argument){  
  (attribute declaration)  
-}  
+}    
+Has the same abilities as class but it cannot inherit or have virtual methods.
 ## compIf (condition) (value)
 Compiles statement/block if is condition is true. When condition name begins is ! condition is inverted.
 ### flag 
