@@ -20,5 +20,4 @@ fn char readChar
 ## class DataWriter Writable   
 fn void close   
 fn void writeString String str  
-fn void writeString String str  
 
