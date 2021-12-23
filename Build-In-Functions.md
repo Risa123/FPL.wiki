@@ -50,7 +50,7 @@ Used to declare main function. Can only be used in main module. requires int as 
 If doesn't contain return it implicitly returns zero.
 ## struct
 Declares structure. 
-Usage: cstruct (identifier) (optionaly: align number of bytes for memory alignment or no argument){  
+Usage: struct (identifier) (optionaly: align number of bytes for memory alignment or no argument){  
  (attribute declaration)  
 }    
 Has the same abilities as class but it cannot inherit or have virtual methods.
