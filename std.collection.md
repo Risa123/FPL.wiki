@@ -11,5 +11,7 @@ Returns element on given index.
 Adds given value to ArrayList.  
 
 # Map;K V;
-##  fn void put K key V value  
+## fn void put K key V value  
 ## fn bool contains K key
+## fn void clear  
+## fn bool isEmpty  
