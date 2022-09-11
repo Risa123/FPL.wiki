@@ -3,7 +3,7 @@ An Identifier is any atom which is not of another type.
 ## String
 Text inside of double quotes. Currently only ascii chars are allowed.
 ## Character
-In format $character. This includes control characters. Space is written as $\s.
+In format $ character. This includes control characters. Space is written as $\s.
 ## Numbers
 Floating point number without type character is literal of type double. Only allowed type character for floating point numbers is F for float literals (1.0F).
 Integer number without type char is literal of type uint or if signed sint.  
