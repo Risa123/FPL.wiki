@@ -16,5 +16,9 @@ project directory
 * src
 * output (for c files created by compiler)
 * build.properties
-
+## Build file format
+output file = (name of output file)  
+gcc = (gcc installation directory)  
+mainModule = (module which serves as main)  
+(optional) ccArgs = (arguments for gcc)  
 
