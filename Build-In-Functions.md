@@ -6,20 +6,20 @@ Arguments are while (condition) (block)
 ## nil
 Returns null pointer.
 ## true and false
-Return their respective bool values.
+Return their respective boolean values.
 ## return
 Used in functions for returning.
 ## (modifier)
 Arguments are (modifier) (block or function expression). Applies modifier.
 ## var
-Used for variable declaration. Arguments are var (variable name) (expression). Type is inferred from exprssion. Declarations of individual variables are separated by END_ARGS.
+Used for variable declaration. Arguments are var (variable name) (expression). Type is inferred from expression. Declarations of individual variables are separated by END_ARGS.
 ## fn
 Used for function declaration. Arguments are fn (return type) (name)(optional (:list of attributes)) (list of arguments in format (type) (name))(block/= expression).
 ## fpointer
 Declares function pointer type arguments are fpointer (return type) (name) (function arguments)
-Last argument is optional if certain modifiers are applied.
+The last argument is optional if certain modifiers are applied.
 ## use
-Used for module importing. Arguments are use (block of statment lists with module names or list of module names on one line).
+Used for module importing. Arguments are use (block of statement lists with module names or list of module names on one line).
 
 ## class
 Declares class. Can contain fields and methods and constructor. All methods have this variable to access instance fields.
@@ -37,17 +37,17 @@ class (name);(names of template arguments; (parents){
 Used to write constructor same as fn without name and return type. Cannot be native. If arguments are ended by ARGS_END they can be followed by call to
 constructor of parent type.  
 Example:
- this (arguments);(parent constrctor arguments) (optional block)
+ this (arguments);(parent constructor arguments) (optional block)
 
 ## []
-Declares static array. Arguments are [] (type) (name) (optional defintion). Currently declares a pointer.
+Declares static array. Arguments are [] (type) (name) (optional definition). Currently, declares a pointer.
 
 ## interface
-Declares interface. Inteface can only declare methods wich are automatically abstract so there is no need to do so explicitly.
+Declares interface. Interface can only declare methods which are automatically abstract, so there is no need to do so explicitly.
 
 ## main
-Used to declare main function. Can only be used in main module. requires int as return.  
-If doesn't contain return it implicitly returns zero.
+Used to declare main function. Can only be used in main module. Requires int as return.  
+If it doesn't contain return then it implicitly returns zero.
 ## struct
 Declares structure. 
 Usage: struct (identifier) (optionaly: align number of bytes for memory alignment or no argument){  
@@ -63,11 +63,11 @@ x86 x64 and ia64 depending on architecture
 ### isPrimitive (type)  
 Compiles if type is primitive.
 ### isInstance (type)  
-Compiles is type is instance type.  
+Check if type is instance type.  
 ## alias (name) (function)  
 Creates alias (name) for (function).   
-## typedef (name) (orignal type / [] (len) (original type))  
-Creates new type from (orignal type).   
+## typedef (name) (original type / [] (len) (original type))  
+Creates new type from (original type).   
 ## try-catch-finally
 Usage:
 `try{  
@@ -75,4 +75,4 @@ Usage:
  Exceptions are stored in variable ex.  
 }finally{ } (optional)`     
 ## asm "(line of assembly code)"   
-Inline assembler. Doesn´t support multiline code.  
+Inline assembler. Doesn’t support multiline code.  
