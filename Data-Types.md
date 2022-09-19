@@ -8,7 +8,7 @@ byte ubyte sbyte
 short ushort sshort
 int  uint sint
 long ulong slong
-All standart operators supported.
+All standard operators supported.
 Integer numbers have toString method.
 Floating point types are float and double.
 
@@ -16,23 +16,23 @@ Floating point types are float and double.
 Operators !,&&,&,|,||,==,!= are supported.  
 fn string toString converts bool to string  
 ## char
-Represents ascii char can be casted to integer numbers and vice-versa.  
+Represents ascii char can be cast to integer numbers and vice-versa.  
 Operators == and != are supported.  
-fn bool isDigit checks if char is digit.   
+fn bool isDigit checks if char is a digit.   
 fn bool isControl checks if char is control character.   
 fn bool isLetter checks if char is letter.   
 fn bool isUpper checks if char is in uppercase.  
 fn bool isLower checks if char is in lowercase.  
-fn bool isHexDigit checks if char could be part of hexadecimal digit.  
+fn bool isHexDigit checks if char could be part of a hexadecimal digit.  
 fn bool isBlank checks if char is space or tabulator.  
 fn bool isPunct checks if char is punctuation character.  
-fn char toLower converts char to lowercased one.  
+fn char toLower converts char to a lowercased one.  
 fn char toUpper converts char to uppercased one.  
 fn string toString converts char to string
 ## pointers
 Declared in format (type)* * is part of type name. Supports pointer arithmetic. 
 Can be cast to string.
-method drf used for dereference if pointer is functional  it is used as function call
+method drf used for dereference if the pointer is functional, it is used as a function call
 ## memory
 Represents memory address or size.
 ## all classes
