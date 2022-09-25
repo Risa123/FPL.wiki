@@ -13,3 +13,6 @@ Used for declaring abstract classes and methods.
 Declares method to be virtual.
 ## override
 Used for overriding methods.
+## since 0.5
+### final 
+Makes it impossible for classes to be parents.
