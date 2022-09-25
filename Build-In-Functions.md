@@ -76,3 +76,6 @@ Usage:
 }finally{ } (optional)`     
 ## asm "(line of assembly code)"   
 Inline assembler. Doesn’t support multiline code.  
+# since 0.5
+## for (variable name, number of iterations)
+For loop. Number of iterations will be stored in (variable name) and will go for (number of iterations).
