@@ -15,6 +15,8 @@ fn int fileSetBuffer void* file byte* buffer int mode memory size
 void* stderr  
 void* stdin  
 void* stdout
+### since 0.5
+fileSetBuffer removed.
 ## typedef ContextData
 Implementation defined.
 ## mode arguments for fileSetBuffer 
