@@ -1,4 +1,4 @@
-# Backend for library.
+Backend functions
 fn int puts string str  
 fn void exit int exitCode 
 fn void contextRestore ContextData context --longjmp
