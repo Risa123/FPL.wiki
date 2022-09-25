@@ -20,4 +20,6 @@ fn char readChar
 ## class DataWriter Writable   
 fn void close   
 fn void writeString String str  
+### since 0.5
+writeString renamed to write
 
