@@ -13,10 +13,11 @@ Integer numbers have toString method.
 Floating point types are float and double.
 ### since 0.5
 Floating point types also have toString. In this case argument can change decimal precision from 1 to 9.  
-Tertiary operator (expression)?(expression),(expression) added.
 ## bool
 Operators !,&&,&,|,||,==,!= are supported.  
 fn string toString converts bool to string  
+### since 0.5
+Tertiary operator (expression)?(expression),(expression) added.
 ## char
 Represents ascii char can be cast to integer numbers and vice-versa.  
 Operators == and != are supported.  
