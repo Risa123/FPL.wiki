@@ -27,8 +27,15 @@ fn bool isHexDigit checks if char could be part of a hexadecimal digit.
 fn bool isBlank checks if char is space or tabulator.  
 fn bool isPunct checks if char is punctuation character.  
 fn char toLower converts char to a lowercased one.  
-fn char toUpper converts char to uppercased one.  
+fn char toUpper converts char to uppercased one.
+fn bool isLower checks if character is upper case  
+fn bool isUpper checks if character is lower case    
 fn string toString converts char to string
+### since 0.5
+toLower renamed to toLowerCase  
+toUpper renamed to toUpperCase  
+isLower renamed to isLowerCase  
+isUpper renamed to isUpperCase  
 ## pointers
 Declared in format (type)* * is part of type name. Supports pointer arithmetic. 
 Can be cast to string.
