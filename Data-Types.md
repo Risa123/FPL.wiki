@@ -11,7 +11,8 @@ long ulong slong
 All standard operators supported.
 Integer numbers have toString method.
 Floating point types are float and double.
-
+### since 0.5
+Floating point types also have toString. In this case argument can change decimal precision form 1.9
 ## bool
 Operators !,&&,&,|,||,==,!= are supported.  
 fn string toString converts bool to string  
@@ -55,3 +56,6 @@ return memory size of object
 ## enum types
 Methods == and != to compare instances.  
 Method id returns ubyte value of instance.  
+## interface types
+### since 0.5
+getObjectSize returns object size.
