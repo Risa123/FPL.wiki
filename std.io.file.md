@@ -6,6 +6,9 @@ fn void close
 ## class FileWriter FileHandler Writable
 this string name  
 fn void write byte* p memory size
+### since 0.5
+**fn void flush**  
+Flushes the buffer.
 
 ## class FileReader FileHandler Readable
 this string name  
