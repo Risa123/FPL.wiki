@@ -63,6 +63,10 @@ Allocate a block of memory.
 Prints str to stdout.
 # fn void print char c
 Prints c to stdout.
+# fn int getCStringLen
+Returns length of cstring.
+## since 0.5
+Return type changed to uint.
 # since 0.5
 ## class NumberFormatException
 Generic exception thrown by Number:parse methods.
