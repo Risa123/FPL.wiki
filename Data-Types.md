@@ -12,7 +12,8 @@ All standard operators supported.
 Integer numbers have toString method.
 Floating point types are float and double.
 ### since 0.5
-Floating point types also have toString. In this case argument can change decimal precision from 1 to 9.  
+Floating point types also have toString. In this case argument can change decimal precision from 1 to 9.   
+NAN,POSITIVE_INFINITY and NEGATIVE_INFINITY fields added to floating point numbers.
 ## bool
 Operators !,&&,&,|,||,==,!= are supported.  
 fn string toString converts bool to string  
