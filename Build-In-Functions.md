@@ -43,19 +43,21 @@ Example:
 Declares static array. Arguments are [] (type) (name) (optional definition). Currently, declares a pointer.
 
 ## interface
-Declares interface. Interface can only declare methods which are automatically abstract, so there is no need to do so explicitly.
+Declares interface. An interface can only declare methods which are automatically abstract, so there is no need to do so explicitly.
 
 ## main
 Used to declare main function. Can only be used in main module. Requires int as return.  
-If it doesn't contain return then it implicitly returns zero.
+If it doesn't contain return, then it implicitly returns zero.
 ## struct
 Declares structure. 
 Usage: struct (identifier) (optionaly: align number of bytes for memory alignment or no argument){  
  (attribute declaration)  
 }    
-Has the same abilities as class but it cannot inherit or have virtual methods.
+Has the same abilities as class, but it cannot inherit or have virtual methods.
 ## compIf (condition) (value)
 Compiles statement/block if is condition is true. When condition name begins is ! condition is inverted.
+### since 0.5
+Can have else and else-if block in same manner regular if can.
 ### flag 
 Compiles if flag is present.    
 default flags:
@@ -69,11 +71,15 @@ Creates alias (name) for (function).
 ## typedef (name) (original type / [] (len) (original type))  
 Creates new type from (original type).   
 ## try-catch-finally
-Usage:
-`try{  
-}catch (exception type or nothing when catch all exceptions)catch{  
- Exceptions are stored in variable ex.  
-}finally{ } (optional)`     
+Usage:   
+try{     
+}catch (exception type or nothing when catch all exceptions)    
+ Exceptions are stored in variable ex.    
+}finally{   
+  
+} (optional)     
+### since 0.5 
+Exception variable is a pointer.
 ## asm "(line of assembly code)"   
 Inline assembler. Doesn’t support multiline code.  
 # since 0.5
