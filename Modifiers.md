@@ -1,18 +1,17 @@
-# Modifiers
-## const
+# const
 Used for constant declaration.
-## native
+# native
 Declares function or variable to be native. C identifiers are enforced, and name mangling is not used. Functions may omit block argument.
-## private
+# private
 Makes variable or function invisible outside of module/class
-## protected
+# protected
 Makes variable invisible outside of class.
-## abstract
+# abstract
 Used for declaring abstract classes and methods.
-## virtual
+# virtual
 Declares method to be virtual.
-## override
+# override
 Used for overriding methods.
-## since 0.5
-### final 
+# since 0.5
+## final 
 Makes it impossible for classes to be parents.
