@@ -1,31 +1,28 @@
-
-## if
+# if
 Arguments are if (condition) (block) (optional else block or another if)
-## while
+# while
 Arguments are while (condition) (block)
-## nil
+# nil
 Returns null pointer.
-## true and false
+# true and false
 Return their respective boolean values.
-## return
+# return
 Used in functions for returning.
-## (modifier)
+# (modifier)
 Arguments are (modifier) (block or function expression). Applies modifier.
-## var
+# var
 Used for variable declaration. Arguments are var (variable name) (expression). Type is inferred from expression. Declarations of individual variables are separated by END_ARGS.
-## fn
+# fn
 Used for function declaration. Arguments are fn (return type) (name)(optional (:list of attributes)) (list of arguments in format (type) (name))(block/= expression).
-## fpointer
+# fpointer
 Declares function pointer type arguments are fpointer (return type) (name) (function arguments)
 The last argument is optional if certain modifiers are applied.
-## use
+# use
 Used for module importing. Arguments are use (block of statement lists with module names or list of module names on one line).
-
-## class
+# class
 Declares class. Can contain fields and methods and constructor. All methods have this variable to access instance fields.
 Arguments for function are class (name) (optional: ;(template type arguments);) (optional: parent type and or list of interfaces to implement).
-##
-### template
+## template
 declaration of template class:  
 class (name);(names of template arguments){  
 
@@ -33,44 +30,44 @@ class (name);(names of template arguments){
 to inherit:
 class (name);(names of template arguments; (parents){  
 }   
-### this
+## this
 Used to write constructor same as fn without name and return type. Cannot be native. If arguments are ended by ARGS_END they can be followed by call to
 constructor of parent type.  
 Example:
  this (arguments);(parent constructor arguments) (optional block)
 
-## []
+# []
 Declares static array. Arguments are [] (type) (name) (optional definition). Currently, declares a pointer.
 
-## interface
+# interface
 Declares interface. An interface can only declare methods which are automatically abstract, so there is no need to do so explicitly.
 
-## main
+# main
 Used to declare main function. Can only be used in main module. Requires int as return.  
 If it doesn't contain return, then it implicitly returns zero.
-## struct
+# struct
 Declares structure. 
 Usage: struct (identifier) (optionaly: align number of bytes for memory alignment or no argument){  
  (attribute declaration)  
 }    
 Has the same abilities as class, but it cannot inherit or have virtual methods.
-## compIf (condition) (value)
+# compIf (condition) (value)
 Compiles statement/block if is condition is true. When condition name begins is ! condition is inverted.
-### since 0.5
+## since 0.5
 Can have else and else-if block in same manner regular if can.
-### flag 
+## flag 
 Compiles if flag is present.    
 default flags:
 x86 x64 and ia64 depending on architecture
-### isPrimitive (type)  
+## isPrimitive (type)  
 Compiles if type is primitive.
-### isInstance (type)  
+## isInstance (type)  
 Check if type is instance type.  
-## alias (name) (function)  
+# alias (name) (function)  
 Creates alias (name) for (function).   
-## typedef (name) (original type / [] (len) (original type))  
+# typedef (name) (original type / [] (len) (original type))  
 Creates new type from (original type).   
-## try-catch-finally
+# try-catch-finally
 Usage:   
 try{     
 }catch (exception type or nothing when catch all exceptions)    
@@ -78,9 +75,9 @@ try{
 }finally{   
   
 } (optional)     
-### since 0.5 
+## since 0.5 
 Exception variable is a pointer.
-## asm "(line of assembly code)"   
+# asm "(line of assembly code)"   
 Inline assembler. Doesn’t support multiline code.  
 # since 0.5
 ## for (variable name, number of iterations)
