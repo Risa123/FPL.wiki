@@ -57,12 +57,14 @@ Compiles statement/block if is condition is true. When condition name begins is 
 Can have else and else-if block in same manner regular if can.
 ## flag 
 Compiles if flag is present.    
-default flags:
-x86 x64 and ia64 depending on architecture
 ## isPrimitive (type)  
 Compiles if type is primitive.
 ## isInstance (type)  
 Check if type is instance type.  
+## os (os name)
+Check if program is being compiled on (os name). Valid os names are windows, linux, osx, solaris
+## arch (name)
+Checks if programs is being compiled on (arch name). Valid architecture names are x86, x64 and ia64.
 # alias (name) (function)  
 Creates alias (name) for (function).   
 # typedef (name) (original type / [] (len) (original type))  
