@@ -1,5 +1,4 @@
-To make this traditional program, write this to your main module:  
-`use std.backend #imports function puts`  
+To make this traditional program, write this to your main module:    
 `main{`  
-` puts "Hello World!"`  
+` print "Hello World!"`  
 `}`  
