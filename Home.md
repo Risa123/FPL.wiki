@@ -3,7 +3,7 @@ The language name is an acronym for Function Processing Language. As the name su
   
 ## Code with all syntactic phenomena
 main{  
- puts "Hello World!" #comment  
+ print "Hello World!" #comment  
  (multi 
   line one)  
  some_func "string", $ c #arguments are two expressions (interpreted as a command sheet) separated by ARG_SEPARATOR  
