@@ -19,6 +19,6 @@ project directory
 ## Build file format
 output file = (name of output file)  
 gcc = (gcc installation directory)  
-mainModule = (name of module with main function written in "module.submodule etc." see module article)  
+mainModule = (name of module with main function written in "module.submodule etc." format)  
 (optional) ccArgs = (arguments for gcc)  
 
