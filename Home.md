@@ -13,12 +13,12 @@ main{
 }
 ## Project structure
 project directory
-* src
+* src - copy the std directory here to use standard library.
 * output (for c files created by compiler)
 * build.properties
 ## Build file format
 output file = (name of output file)  
 gcc = (gcc installation directory)  
-mainModule = (module which serves as main)  
+mainModule = (name of module with main function written in format used for modules)  
 (optional) ccArgs = (arguments for gcc)  
 
