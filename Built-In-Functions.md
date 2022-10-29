@@ -44,7 +44,7 @@ Declares interface. An interface can only declare methods which are automaticall
 
 # main
 Used to declare main function. Can only be used in main module. Requires int as return.  
-If it doesn't contain return, then it implicitly returns zero.
+If it doesn't contain return, then it implicitly returns zero. Variables (int argc) and (String* args) are available to access program arguments.
 # struct
 Declares structure. 
 Usage: struct (identifier) (optionaly: align number of bytes for memory alignment or no argument){  
@@ -54,7 +54,7 @@ Has the same abilities as class, but it cannot inherit or have virtual methods.
 # compIf (condition) (value)
 Compiles statement/block if is condition is true. When condition name begins is ! condition is inverted.
 ## since 0.5
-Can have else and else-if block in same manner regular if can.
+Can have else and else-if block in same manner regular if does.
 ## flag 
 Compiles if flag is present.    
 ## isPrimitive (type)  
